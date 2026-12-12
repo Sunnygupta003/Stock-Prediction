@@ -1,0 +1,45 @@
+NeuroGuard Multi-Model Training Log — 2026-12-02T16:11:12.482580+00:00
+Dataset: healthcare-dataset-stroke-data.csv | Rows: 5109 | Train: 4087 | Test: 1022
+================================================================================
+
+Model: Dummy Baseline (Most Frequent) (dummy_baseline)
+  Training Time: 0.98s
+  Best Hyperparameters: {"strategy": "most_frequent"}
+  Tuned Threshold (CV F2): 0.5
+  Test (Default 0.5): ROC-AUC=0.5 Recall=0.0 F1=0.0 Acc=0.9511
+  Test (Tuned 0.5): ROC-AUC=0.5 Recall=0.0 F1=0.0 F2=0.0 Acc=0.9511
+
+Model: Logistic Regression (logistic_regression)
+  Training Time: 17.42s
+  Best Hyperparameters: {"C": 0.05, "penalty": "l2"}
+  Tuned Threshold (CV F2): 0.54
+  Test (Default 0.5): ROC-AUC=0.8402 Recall=0.8 F1=0.2266 Acc=0.7329
+  Test (Tuned 0.54): ROC-AUC=0.8402 Recall=0.8 F1=0.2492 F2=0.4246 Acc=0.7642
+
+Model: Random Forest (random_forest)
+  Training Time: 44.58s
+  Best Hyperparameters: {"max_depth": 12, "min_samples_leaf": 5, "n_estimators": 300}
+  Tuned Threshold (CV F2): 0.24
+  Test (Default 0.5): ROC-AUC=0.7926 Recall=0.34 F1=0.2208 Acc=0.8826
+  Test (Tuned 0.24): ROC-AUC=0.7926 Recall=0.84 F1=0.2044 F2=0.3743 Acc=0.68
+
+Model: XGBoost (xgboost)
+  Training Time: 66.82s
+  Best Hyperparameters: {"learning_rate": 0.03, "max_depth": 3, "n_estimators": 150}
+  Tuned Threshold (CV F2): 0.39
+  Test (Default 0.5): ROC-AUC=0.8238 Recall=0.74 F1=0.2277 Acc=0.7544
+  Test (Tuned 0.39): ROC-AUC=0.8238 Recall=0.8 F1=0.1966 F2=0.3591 Acc=0.68
+
+Model: SVM (RBF Kernel) (svm)
+  Training Time: 135.29s
+  Best Hyperparameters: {"C": 0.5, "gamma": 0.05}
+  Tuned Threshold (CV F2): 0.39
+  Test (Default 0.5): ROC-AUC=0.8152 Recall=0.72 F1=0.225 Acc=0.7573
+  Test (Tuned 0.39): ROC-AUC=0.8152 Recall=0.76 F1=0.2016 F2=0.3605 Acc=0.7055
+
+Model: LightGBM (lightgbm)
+  Training Time: 28.91s
+  Best Hyperparameters: {"learning_rate": 0.03, "max_depth": 3, "n_estimators": 150, "num_leaves": 15}
+  Tuned Threshold (CV F2): 0.36
+  Test (Default 0.5): ROC-AUC=0.8243 Recall=0.74 F1=0.2305 Acc=0.7583
+  Test (Tuned 0.36): ROC-AUC=0.8243 Recall=0.82 F1=0.1911 F2=0.3541 Acc=0.6605

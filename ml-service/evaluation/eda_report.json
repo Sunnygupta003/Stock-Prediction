@@ -1,0 +1,285 @@
+{
+  "phase": "Phase 1 - Dataset Analysis",
+  "dataset": {
+    "file": "healthcare-dataset-stroke-data.csv",
+    "source": "Fedesoriano / Kaggle",
+    "total_rows": 5110,
+    "total_columns": 12,
+    "columns": [
+      "id",
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "avg_glucose_level",
+      "bmi",
+      "smoking_status",
+      "stroke"
+    ],
+    "features_used": [
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "avg_glucose_level",
+      "bmi",
+      "smoking_status"
+    ],
+    "target_column": "stroke",
+    "dropped_columns": [
+      "id"
+    ]
+  },
+  "target_distribution": {
+    "stroke_0_no_stroke": 4861,
+    "stroke_1_stroke": 249,
+    "stroke_0_pct": 95.1272,
+    "stroke_1_pct": 4.8728,
+    "imbalance_ratio": 19.52
+  },
+  "missing_values": {
+    "bmi_na_string_count": 201,
+    "bmi_missing_pct": 3.9335,
+    "other_columns": "No missing values",
+    "handling_strategy": "pd.to_numeric(errors='coerce') then median imputation on training set only"
+  },
+  "duplicates": 0,
+  "categorical_stats": {
+    "gender": {
+      "Male": 2115,
+      "Female": 2994,
+      "Other": 1
+    },
+    "ever_married": {
+      "Yes": 3353,
+      "No": 1757
+    },
+    "work_type": {
+      "Private": 2925,
+      "Self-employed": 819,
+      "Govt_job": 657,
+      "children": 687,
+      "Never_worked": 22
+    },
+    "Residence_type": {
+      "Urban": 2596,
+      "Rural": 2514
+    },
+    "smoking_status": {
+      "formerly smoked": 885,
+      "never smoked": 1892,
+      "smokes": 789,
+      "Unknown": 1544
+    }
+  },
+  "numerical_stats": {
+    "age": {
+      "count": 5110,
+      "mean": 43.2266,
+      "std": 22.6104,
+      "min": 0.08,
+      "25%": 25.0,
+      "50%": 45.0,
+      "75%": 61.0,
+      "max": 82.0
+    },
+    "avg_glucose_level": {
+      "count": 5110,
+      "mean": 106.1477,
+      "std": 45.2791,
+      "min": 55.12,
+      "25%": 77.24,
+      "50%": 91.89,
+      "75%": 114.09,
+      "max": 271.74
+    },
+    "bmi": {
+      "count": 4909,
+      "mean": 28.8932,
+      "std": 7.8533,
+      "min": 10.3,
+      "25%": 23.5,
+      "50%": 28.1,
+      "75%": 33.1,
+      "max": 97.6
+    }
+  },
+  "binary_stats": {
+    "hypertension": {
+      "0": 4612,
+      "1": 498
+    },
+    "heart_disease": {
+      "1": 276,
+      "0": 4834
+    }
+  },
+  "outlier_stats": {
+    "age": {
+      "Q1": 25.0,
+      "Q3": 61.0,
+      "IQR": 36.0,
+      "lower": -29.0,
+      "upper": 115.0,
+      "n_outliers": 0,
+      "pct": 0.0
+    },
+    "avg_glucose_level": {
+      "Q1": 77.24,
+      "Q3": 114.09,
+      "IQR": 36.85,
+      "lower": 21.965,
+      "upper": 169.365,
+      "n_outliers": 627,
+      "pct": 12.2701
+    },
+    "bmi": {
+      "Q1": 23.5,
+      "Q3": 33.1,
+      "IQR": 9.6,
+      "lower": 9.1,
+      "upper": 47.5,
+      "n_outliers": 110,
+      "pct": 2.2408
+    }
+  },
+  "feature_target_relationship": {
+    "categorical_stroke_rates": {
+      "gender": {
+        "Male": 5.1064,
+        "Female": 4.7094,
+        "Other": 0.0
+      },
+      "ever_married": {
+        "Yes": 6.5613,
+        "No": 1.6505
+      },
+      "work_type": {
+        "Private": 5.094,
+        "Self-employed": 7.9365,
+        "Govt_job": 5.0228,
+        "children": 0.2911,
+        "Never_worked": 0.0
+      },
+      "Residence_type": {
+        "Urban": 5.2003,
+        "Rural": 4.5346
+      },
+      "smoking_status": {
+        "formerly smoked": 7.9096,
+        "never smoked": 4.7569,
+        "smokes": 5.3232,
+        "Unknown": 3.044
+      }
+    },
+    "binary_stroke_rates": {
+      "hypertension": {
+        "0": 3.9679,
+        "1": 13.253
+      },
+      "heart_disease": {
+        "0": 4.1787,
+        "1": 17.029
+      }
+    }
+  },
+  "age_group_analysis": [
+    {
+      "group": "<18",
+      "total": 856,
+      "stroke": 2,
+      "rate_pct": 0.2336
+    },
+    {
+      "group": "18-35",
+      "total": 989,
+      "stroke": 1,
+      "rate_pct": 0.1011
+    },
+    {
+      "group": "35-50",
+      "total": 1055,
+      "stroke": 17,
+      "rate_pct": 1.6114
+    },
+    {
+      "group": "50-65",
+      "total": 1183,
+      "stroke": 70,
+      "rate_pct": 5.9172
+    },
+    {
+      "group": "65-80",
+      "total": 841,
+      "stroke": 119,
+      "rate_pct": 14.1498
+    },
+    {
+      "group": "80+",
+      "total": 186,
+      "stroke": 40,
+      "rate_pct": 21.5054
+    }
+  ],
+  "glucose_group_analysis": [
+    {
+      "group": "<70 Low",
+      "total": 754,
+      "stroke": 27,
+      "rate_pct": 3.5809
+    },
+    {
+      "group": "70-100 Normal",
+      "total": 2377,
+      "stroke": 85,
+      "rate_pct": 3.5759
+    },
+    {
+      "group": "100-126 Pre-diabetic",
+      "total": 998,
+      "stroke": 37,
+      "rate_pct": 3.7074
+    },
+    {
+      "group": "126-200 Diabetic",
+      "total": 547,
+      "stroke": 44,
+      "rate_pct": 8.0439
+    },
+    {
+      "group": ">200 High",
+      "total": 434,
+      "stroke": 56,
+      "rate_pct": 12.9032
+    }
+  ],
+  "key_findings": [
+    "Dataset: 5110 patients, 12 columns",
+    "Class imbalance: 95.13% no-stroke vs 4.87% stroke (19.5:1 ratio)",
+    "bmi has 201 'N/A' string values (3.93%) \u2014 must use pd.to_numeric(errors='coerce')",
+    "No other missing values found in any column",
+    "Duplicates found: 0",
+    "Age is strongly associated with stroke \u2014 65-80 and 80+ groups have highest stroke rates",
+    "High glucose levels (>200) associated with highest stroke rates",
+    "Hypertension patients have significantly higher stroke rate",
+    "Heart disease patients have significantly higher stroke rate",
+    "Formerly smoked / smokes groups have higher stroke rates than never smoked",
+    "SMOTE must be applied ONLY on training data after stratified split",
+    "Accuracy alone is misleading \u2014 use Recall, ROC-AUC, F1, PR-AUC as primary metrics"
+  ],
+  "preprocessing_plan": {
+    "bmi_imputation": "pd.to_numeric(errors='coerce') then median imputation (training set only)",
+    "categorical_encoding": "OneHotEncoder for gender, ever_married, work_type, Residence_type, smoking_status",
+    "binary_features": "hypertension, heart_disease kept as 0/1 integers",
+    "numerical_scaling": "StandardScaler for age, avg_glucose_level, bmi",
+    "train_test_split": "80/20 stratified split (random_state=42)",
+    "imbalance_strategy": "SMOTE on training data only + class_weight='balanced' comparison",
+    "pipeline": "sklearn ColumnTransformer + Pipeline (prevents data leakage)"
+  }
+}

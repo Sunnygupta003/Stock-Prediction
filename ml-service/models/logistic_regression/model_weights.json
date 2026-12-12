@@ -1,0 +1,105 @@
+{
+  "algorithm": "LogisticRegression",
+  "preprocessing": {
+    "numeric": {
+      "features": [
+        "age",
+        "avg_glucose_level",
+        "bmi"
+      ],
+      "imputer_medians": [
+        45.0,
+        91.89,
+        28.1
+      ],
+      "scaler_means": [
+        43.259368730119895,
+        105.89508686077806,
+        28.85077073648153
+      ],
+      "scaler_stds": [
+        22.639473103315016,
+        44.671378720779465,
+        7.7366492354734975
+      ]
+    },
+    "binary": {
+      "features": [
+        "hypertension",
+        "heart_disease"
+      ],
+      "imputer_fills": [
+        0.0,
+        0.0
+      ]
+    },
+    "categorical": {
+      "features": [
+        "gender",
+        "ever_married",
+        "work_type",
+        "Residence_type",
+        "smoking_status"
+      ],
+      "imputer_fills": [
+        "Female",
+        "Yes",
+        "Private",
+        "Urban",
+        "never smoked"
+      ],
+      "ohe_categories": [
+        [
+          "Female",
+          "Male"
+        ],
+        [
+          "No",
+          "Yes"
+        ],
+        [
+          "Govt_job",
+          "Never_worked",
+          "Private",
+          "Self-employed",
+          "children"
+        ],
+        [
+          "Rural",
+          "Urban"
+        ],
+        [
+          "Unknown",
+          "formerly smoked",
+          "never smoked",
+          "smokes"
+        ]
+      ]
+    }
+  },
+  "classifier": {
+    "coef": [
+      1.9898415578113116,
+      0.1786035423970701,
+      0.02655523800659259,
+      0.4996149155883969,
+      0.02202086931327708,
+      0.03211907860871252,
+      -0.03481485499333002,
+      0.040970878952010834,
+      -0.04366665533653388,
+      -0.04643965268365728,
+      -0.018935303195334978,
+      0.16255752760835968,
+      -0.17068156262427586,
+      0.0708032145103018,
+      -0.09233877289042025,
+      0.08964299650580328,
+      -0.059427832945262694,
+      0.08016961286858534,
+      -0.2381156847379916,
+      0.21467812843007783
+    ],
+    "intercept": -1.403552191313939
+  }
+}

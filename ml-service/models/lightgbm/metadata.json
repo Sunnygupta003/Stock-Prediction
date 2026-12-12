@@ -1,0 +1,96 @@
+{
+  "model_name": "lightgbm",
+  "display_name": "LightGBM",
+  "version": "v1",
+  "algorithm": "LightGBM",
+  "dataset_version": "fedesoriano_v1",
+  "feature_version": "features_v1",
+  "trained_at": "2026-12-02T16:16:11.597446+00:00",
+  "features": [
+    "age",
+    "avg_glucose_level",
+    "bmi",
+    "hypertension",
+    "heart_disease",
+    "gender",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "smoking_status"
+  ],
+  "threshold": 0.36,
+  "hyperparameters": {
+    "learning_rate": 0.03,
+    "max_depth": 3,
+    "n_estimators": 150,
+    "num_leaves": 15
+  },
+  "metrics": {
+    "accuracy": 0.6605,
+    "balanced_accuracy": 0.7361,
+    "precision": 0.1082,
+    "recall": 0.82,
+    "specificity": 0.6523,
+    "f1": 0.1911,
+    "f2": 0.3541,
+    "roc_auc": 0.8243,
+    "pr_auc": 0.1957,
+    "mcc": 0.2109,
+    "kappa": 0.1146,
+    "brier_score": 0.1321,
+    "log_loss": 0.3786,
+    "tn": 634,
+    "fp": 338,
+    "fn": 9,
+    "tp": 41
+  },
+  "metrics_default_threshold": {
+    "accuracy": 0.7583,
+    "balanced_accuracy": 0.7496,
+    "precision": 0.1365,
+    "recall": 0.74,
+    "specificity": 0.7593,
+    "f1": 0.2305,
+    "f2": 0.3928,
+    "roc_auc": 0.8243,
+    "pr_auc": 0.1957,
+    "mcc": 0.244,
+    "kappa": 0.1612,
+    "brier_score": 0.1321,
+    "log_loss": 0.3786,
+    "tn": 738,
+    "fp": 234,
+    "fn": 13,
+    "tp": 37
+  },
+  "cv_metrics": {
+    "accuracy": "0.7685 \u00b1 0.0147",
+    "balanced_accuracy": "0.6996 \u00b1 0.0407",
+    "precision": "0.1252 \u00b1 0.0180",
+    "recall": "0.6232 \u00b1 0.0702",
+    "specificity": "0.7760 \u00b1 0.0120",
+    "f1": "0.2085 \u00b1 0.0289",
+    "f2": "0.3469 \u00b1 0.0450",
+    "roc_auc": "0.8046 \u00b1 0.0394",
+    "pr_auc": "0.1576 \u00b1 0.0145",
+    "mcc": "0.2006 \u00b1 0.0431",
+    "kappa": "0.1385 \u00b1 0.0319",
+    "brier_score": "0.1241 \u00b1 0.0062",
+    "log_loss": "0.3558 \u00b1 0.0157"
+  },
+  "risk_thresholds": {
+    "lower": [
+      0.0,
+      0.2
+    ],
+    "moderate": [
+      0.2,
+      0.5
+    ],
+    "higher": [
+      0.5,
+      1.0
+    ]
+  },
+  "is_active": true
+}

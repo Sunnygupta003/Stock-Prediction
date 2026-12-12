@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "forPatients": "For Patients",
+    "forDoctors": "For Doctors",
+    "faq": "FAQ",
+    "dashboard": "Dashboard",
+    "assessment": "Assessment",
+    "reports": "Reports",
+    "history": "History",
+    "privacy": "Privacy & Consent",
+    "doctors": "Find Doctors",
+    "appointments": "Appointments",
+    "messages": "Messages",
+    "profile": "Profile",
+    "availability": "Availability",
+    "lookup": "Patient Lookup",
+    "patientLogin": "Patient Login",
+    "doctorLogin": "Doctor Login",
+    "patientRegister": "Patient Register",
+    "doctorRegister": "Doctor Register",
+    "logout": "Log Out"
+  },
+  "hero": {
+    "headlinePrefix": "Know Your Stroke Risk.",
+    "headlineSuffix": "Act Before It Happens.",
+    "sub": "NeuroGuard combines clinical-grade predictive modeling with transparent SHAP feature attribution to uncover cerebrovascular vulnerability before acute onset.",
+    "patientCta": "Patient Login",
+    "doctorCta": "Doctor Login",
+    "tag": "Clinically Inspired AI",
+    "explainableAi": "100% Explainable AI",
+    "privateEncrypted": "Private & Encrypted",
+    "rocAucBadge": "0.84 ROC-AUC Validated"
+  },
+  "stats": {
+    "records": "Patient Records Trained",
+    "rocAuc": "ROC-AUC Performance",
+    "factors": "Clinical Factors Evaluated",
+    "explainable": "Interpretable Predictions"
+  },
+  "howItWorks": {
+    "tag": "Simple 3-Step Process",
+    "title": "From Biometric Markers to Actionable Clarity",
+    "desc": "NeuroGuard transforms routine clinical values into transparent, personalized cerebrovascular intelligence in under two minutes.",
+    "step1Title": "Enter Clinical Indicators",
+    "step1Desc": "Input 10 vital health factors including age, blood pressure, fasting glucose, BMI, and lifestyle details via an intuitive guided wizard.",
+    "step2Title": "Instant Neural Inference",
+    "step2Desc": "The ML engine evaluates your parameters against balanced clinical cohorts, predicting statistical vulnerability with zero cloud latency.",
+    "step3Title": "SHAP Explainability & PDF",
+    "step3Desc": "Review diverging factor attribution charts, personalized prevention guidance, and export a print-ready clinical report for your physician."
+  },
+  "features": {
+    "tag": "Advanced Capabilities",
+    "title": "Clinical-Grade Architecture Built for Patients and Providers",
+    "f1Title": "Dual-Role Workflows",
+    "f1Desc": "Separate dedicated portals with custom dashboards for patients and licensed clinicians.",
+    "f2Title": "Strict Privacy & Consent",
+    "f2Desc": "Granular medical record sharing controls with immutable access logging and instant revocation.",
+    "f3Title": "Real-Time Consultations",
+    "f3Desc": "Integrated WebSockets messaging and secure high-definition video calling with your assigned physician.",
+    "f4Title": "Transparent AI Metrics",
+    "f4Desc": "Honest model performance reporting with ROC curves, confusion matrices, and transparent clinical limitations."
+  },
+  "patients": {
+    "tag": "Patient-Centered Care",
+    "title": "Empowering You with Clear, Transparent Health Intelligence",
+    "desc": "Take control of your vascular wellness. Understand how blood pressure, glucose, and daily habits directly influence your risk trajectory.",
+    "point1": "Instant risk stratification with personalized health recommendations",
+    "point2": "Comprehensive SHAP attribution explaining every positive and negative factor",
+    "point3": "Direct telemedicine consultation booking with licensed neurologists"
+  },
+  "doctors": {
+    "tag": "Physician Portal",
+    "title": "Precision Clinical Triage & Telemedicine Integration",
+    "desc": "Designed specifically for neurologists and cardiologists. Access consenting patient charts, review ML feature weights, and conduct HD video consultations.",
+    "point1": "Instant patient code lookup with real-time consent verification",
+    "point2": "Granular clinical progress notes and longitudinal assessment tracking",
+    "point3": "Flexible weekly schedule management and integrated teleconsultation suite"
+  },
+  "fast": {
+    "tag": "Life-Saving Medical Recognition",
+    "title": "F.A.S.T. Stroke Emergency Protocol",
+    "subtitle": "If you or someone around you shows any of these signs, seek emergency medical care immediately.",
+    "fTitle": "Face Drooping",
+    "fDesc": "Does one side of the face droop or feel numb? Ask the person to smile.",
+    "aTitle": "Arm Weakness",
+    "aDesc": "Is one arm weak or numb? Ask them to raise both arms. Does one drift down?",
+    "sTitle": "Speech Difficulty",
+    "sDesc": "Is speech slurred or difficult to understand? Ask them to repeat a simple sentence.",
+    "tTitle": "Time to Call Emergency",
+    "tDesc": "Stroke is a medical emergency. Every minute saves billions of brain cells.",
+    "emergencyIndia": "India Emergency: 112 / 108",
+    "emergencyUS": "International Emergency: 911"
+  },
+  "ethics": {
+    "tag": "Ethical Machine Learning",
+    "title": "Why Model Transparency & Calibration Matter in Healthcare",
+    "desc": "Machine learning in medicine must never operate as an opaque black box. In stroke prediction, benchmark datasets exhibit profound class imbalance (~5% stroke events), requiring careful threshold tuning, SMOTE calibration, and granular SHAP feature attribution.",
+    "quote": "Our objective is not to replace clinical judgment, but to empower patients and medical staff with calibrated, interpretable probabilities that motivate timely lifestyle interventions."
+  },
+  "faq": {
+    "tag": "Frequently Asked Questions",
+    "title": "Clinical & Technical FAQ"
+  },
+  "cta": {
+    "title": "Take the First Step Toward Cerebrovascular Wellness",
+    "subtitle": "Complete a 2-minute clinical screening or connect with a specialist doctor today.",
+    "patientBtn": "Start Patient Screening",
+    "doctorBtn": "Doctor Access Portal"
+  },
+  "auth": {
+    "patientSignIn": "Patient Sign In",
+    "doctorSignIn": "Physician Sign In",
+    "patientRegister": "Create Patient Account",
+    "doctorRegister": "Physician Registration",
+    "idOrEmail": "NeuroGuard ID or Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "specialization": "Clinical Specialization",
+    "hospital": "Hospital / Clinic Affiliation",
+    "experience": "Years of Experience",
+    "fee": "Consultation Fee ($)",
+    "confirmPassword": "Confirm Password",
+    "rememberMe": "Remember me for 30 days",
+    "forgotPassword": "Forgot password?",
+    "signInBtn": "Sign In to Portal",
+    "createAccountBtn": "Register Account",
+    "haveAccount": "Already registered? Sign In",
+    "needAccount": "Need an account? Register here",
+    "copyId": "Copy ID",
+    "downloadCard": "Download ID Card",
+    "idCelebration": "Welcome to NeuroGuard",
+    "idCelebrationSub": "Your official healthcare identity has been securely generated."
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "patientTitle": "Patient Health Portal",
+    "doctorTitle": "Physician Clinical Portal",
+    "kpiTotalAssessments": "Total Screenings",
+    "kpiLatestRisk": "Latest Risk Tier",
+    "kpiNextAppointment": "Next Consultation",
+    "kpiActiveDoctors": "Connected Specialists",
+    "kpiAssignedPatients": "Active Patients",
+    "kpiUpcomingSlots": "Upcoming Appointments",
+    "kpiNotesWritten": "Clinical Notes",
+    "kpiAvgRating": "Physician Rating",
+    "quickActions": "Quick Actions",
+    "recentActivity": "Recent Activity",
+    "noActivity": "No recent activity recorded."
+  },
+  "results": {
+    "title": "Estimated Screening Risk Score",
+    "disclaimer": "This is a statistical estimate from an educational machine learning model, not a definitive medical diagnosis.",
+    "shapTitle": "Individual SHAP Factor Attribution",
+    "shapDesc": "Features pushing risk higher (red) vs lowering risk (green)",
+    "recommendationsTitle": "Personalized Clinical Guidance",
+    "modelPerfTitle": "AI Model Performance & Calibration",
+    "limitationsTitle": "Critical Clinical Limitations",
+    "consultDoctorBanner": "Higher Risk Detected — Consult a Specialist Soon",
+    "bookConsultBtn": "Book Video Consultation"
+  },
+  "disclaimer": {
+    "title": "Educational Medical Disclaimer",
+    "text": "NeuroGuard is an educational screening and risk stratification platform powered by machine learning. It provides statistical estimates and is NOT a medical diagnosis or substitute for professional clinical advice."
+  }
+}

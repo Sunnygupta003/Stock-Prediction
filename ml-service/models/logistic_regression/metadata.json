@@ -1,0 +1,94 @@
+{
+  "model_name": "logistic_regression",
+  "display_name": "Logistic Regression",
+  "version": "v1",
+  "algorithm": "Logistic Regression",
+  "dataset_version": "fedesoriano_v1",
+  "feature_version": "features_v1",
+  "trained_at": "2026-12-02T16:11:32.562538+00:00",
+  "features": [
+    "age",
+    "avg_glucose_level",
+    "bmi",
+    "hypertension",
+    "heart_disease",
+    "gender",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "smoking_status"
+  ],
+  "threshold": 0.54,
+  "hyperparameters": {
+    "C": 0.05,
+    "penalty": "l2"
+  },
+  "metrics": {
+    "accuracy": 0.7642,
+    "balanced_accuracy": 0.7812,
+    "precision": 0.1476,
+    "recall": 0.8,
+    "specificity": 0.7623,
+    "f1": 0.2492,
+    "f2": 0.4246,
+    "roc_auc": 0.8402,
+    "pr_auc": 0.2729,
+    "mcc": 0.2748,
+    "kappa": 0.1816,
+    "brier_score": 0.1728,
+    "log_loss": 0.5041,
+    "tn": 741,
+    "fp": 231,
+    "fn": 10,
+    "tp": 40
+  },
+  "metrics_default_threshold": {
+    "accuracy": 0.7329,
+    "balanced_accuracy": 0.7647,
+    "precision": 0.132,
+    "recall": 0.8,
+    "specificity": 0.7294,
+    "f1": 0.2266,
+    "f2": 0.3976,
+    "roc_auc": 0.8402,
+    "pr_auc": 0.2729,
+    "mcc": 0.2501,
+    "kappa": 0.1557,
+    "brier_score": 0.1728,
+    "log_loss": 0.5041,
+    "tn": 709,
+    "fp": 263,
+    "fn": 10,
+    "tp": 40
+  },
+  "cv_metrics": {
+    "accuracy": "0.7399 \u00b1 0.0141",
+    "balanced_accuracy": "0.7560 \u00b1 0.0265",
+    "precision": "0.1318 \u00b1 0.0115",
+    "recall": "0.7738 \u00b1 0.0419",
+    "specificity": "0.7382 \u00b1 0.0130",
+    "f1": "0.2251 \u00b1 0.0184",
+    "f2": "0.3918 \u00b1 0.0286",
+    "roc_auc": "0.8357 \u00b1 0.0238",
+    "pr_auc": "0.1853 \u00b1 0.0350",
+    "mcc": "0.2440 \u00b1 0.0277",
+    "kappa": "0.1548 \u00b1 0.0205",
+    "brier_score": "0.1720 \u00b1 0.0074",
+    "log_loss": "0.5007 \u00b1 0.0189"
+  },
+  "risk_thresholds": {
+    "lower": [
+      0.0,
+      0.2
+    ],
+    "moderate": [
+      0.2,
+      0.5
+    ],
+    "higher": [
+      0.5,
+      1.0
+    ]
+  },
+  "is_active": false
+}

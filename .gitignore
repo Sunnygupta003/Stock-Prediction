@@ -1,0 +1,62 @@
+# Git Ignore — NeuroGuard
+
+# Environment files (NEVER commit secrets)
+.env
+.env.local
+.env.production
+backend/.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# ML Models & Local Site-Packages
+ml-service/models/*/model.joblib
+ml-service/site-packages/
+
+# Local Excel Storage & Backups (auto-initialized on boot)
+backend/storage/*.xlsx
+backend/storage/backups/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+coverage/
+.nyc_output/
+htmlcov/
